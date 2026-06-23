@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".activity.SettingActivity">
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sign_bg"
+        app:tint="@color/teal_700" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Setting"
+                android:layout_marginBottom="10dp"
+                android:textColor="@color/black"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/ac_Linear"
+                android:layout_width="match_parent"
+                android:padding="10dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:background="@drawable/input_bg"
+                android:layout_marginTop="20dp"
+                android:layout_margin="5dp"
+                android:paddingVertical="12dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ic_account"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_account"/>
+
+                <TextView
+                    android:id="@+id/tv_accountInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_marginStart="16dp"
+                    android:text="Account Info"
+                    android:textSize="16sp" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/linear_sync"
+                android:layout_width="match_parent"
+                android:background="@drawable/input_bg"
+                android:layout_margin="5dp"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:gravity="center"
+                android:paddingVertical="12dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_sync" />
+
+                <TextView
+                    android:id="@+id/tvSync"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Sync Now"
+                    android:textStyle="bold"
+                    android:textSize="16sp" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/logoutLinear"
+                android:layout_width="match_parent"
+                android:padding="10dp"
+                android:layout_margin="5dp"
+                android:gravity="center"
+                android:layout_height="wrap_content"
+                android:paddingVertical="12dp"
+                android:background="@drawable/input_bg"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/ic_logout"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:tint="@color/red"
+                    android:src="@drawable/ic_logout"
+                    tools:ignore="UseAppTint" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:textColor="@color/red"
+                    android:textStyle="bold"
+                    android:text="Logout"
+                    android:textSize="16sp" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tv_lastTimeSync"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Last Sync: 2:34 PM"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="60dp"
+                android:textColor="#999999" />
+
+        </LinearLayout>
+
+
+</LinearLayout>

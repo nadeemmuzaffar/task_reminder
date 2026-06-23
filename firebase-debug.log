@@ -1,0 +1,25 @@
+[debug] [2025-12-10T14:24:53.163Z] ----------------------------------------------------------------------
+[debug] [2025-12-10T14:24:53.168Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\CBPC-01\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init functions
+[debug] [2025-12-10T14:24:53.169Z] CLI Version:   14.27.0
+[debug] [2025-12-10T14:24:53.169Z] Platform:      win32
+[debug] [2025-12-10T14:24:53.169Z] Node Version:  v22.18.0
+[debug] [2025-12-10T14:24:53.169Z] Time:          Wed Dec 10 2025 19:54:53 GMT+0530 (India Standard Time)
+[debug] [2025-12-10T14:24:53.170Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\CBPC-01\AndroidStudioProjects\SRS
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
